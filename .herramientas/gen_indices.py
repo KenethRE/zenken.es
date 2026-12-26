@@ -108,7 +108,7 @@ def indice_modulo(cod, m):
 
 def indice_general(cuentas):
     out = CABEZA.format(titulo="Simuladores · Zenken", css="comun/sim.css", migas="",
-                        h1="Simuladores de electricidad y electrónica", sub="Módulos de aviónica · Aviation Group")
+                        h1="Simuladores de electricidad y electrónica", sub="Módulos de aviónica")
     out += '  <p class="intro">Simulaciones interactivas de los módulos de electricidad, electrónica y técnicas digitales. Elige tu módulo.</p>\n  <div class="lista">\n'
     for cod, m in MODULOS.items():
         if cuentas.get(cod):
